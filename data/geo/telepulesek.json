@@ -7155,11 +7155,101 @@
   "lon": 16.64992,
   "megye": "Vas megye"
  },
+ "Magyarszentmiklós": {
+  "jaras": null,
+  "lat": 46.53782,
+  "lon": 16.93563,
+  "megye": "Zala megye"
+ },
+ "Magyarszerdahely": {
+  "jaras": null,
+  "lat": 46.55493,
+  "lon": 16.93582,
+  "megye": "Zala megye"
+ },
+ "Magyarszombatfa": {
+  "jaras": null,
+  "lat": 46.76095,
+  "lon": 16.34036,
+  "megye": "Vas megye"
+ },
+ "Magyartelek": {
+  "jaras": null,
+  "lat": 45.94484,
+  "lon": 17.98335,
+  "megye": "Baranya megye"
+ },
+ "Majosháza": {
+  "jaras": null,
+  "lat": 47.26448,
+  "lon": 18.99585,
+  "megye": "Pest megye"
+ },
+ "Majs": {
+  "jaras": null,
+  "lat": 45.90873,
+  "lon": 18.6003,
+  "megye": "Baranya megye"
+ },
+ "Maklár": {
+  "jaras": null,
+  "lat": 47.80432,
+  "lon": 20.41312,
+  "megye": "Heves megye"
+ },
+ "Makád": {
+  "jaras": null,
+  "lat": 47.08844,
+  "lon": 18.92633,
+  "megye": "Pest megye"
+ },
+ "Makó": {
+  "jaras": null,
+  "lat": 46.21504,
+  "lon": 20.4751,
+  "megye": "Csongrád-Csanád megye"
+ },
+ "Marcali": {
+  "jaras": null,
+  "lat": 46.57935,
+  "lon": 17.41357,
+  "megye": "Somogy megye"
+ },
+ "Marcaltő": {
+  "jaras": null,
+  "lat": 47.43463,
+  "lon": 17.3665,
+  "megye": "Veszprém megye"
+ },
+ "Markaz": {
+  "jaras": null,
+  "lat": 47.82667,
+  "lon": 20.05476,
+  "megye": "Heves megye"
+ },
+ "Markotabödöge": {
+  "jaras": null,
+  "lat": 47.68174,
+  "lon": 17.31044,
+  "megye": "Győr-Moson-Sopron megye"
+ },
+ "Markóc": {
+  "jaras": null,
+  "lat": 45.86313,
+  "lon": 17.76267,
+  "megye": "Baranya megye"
+ },
  "Maroslele": {
   "jaras": null,
   "lat": 46.27067,
   "lon": 20.34186,
   "megye": "Csongrád-Csanád vármegye"
+ },
+ "Martfű": {
+  "jaras": null,
+  "lat": 47.01862,
+  "lon": 20.28139,
+  "megye": "Jász-Nagykun-Szolnok megye"
  },
  "Mecseknádasd": {
   "jaras": null,
