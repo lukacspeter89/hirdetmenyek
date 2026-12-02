@@ -7251,11 +7251,101 @@
   "lon": 20.28139,
   "megye": "Jász-Nagykun-Szolnok megye"
  },
+ "Martonfa": {
+  "jaras": null,
+  "lat": 46.11633,
+  "lon": 18.37307,
+  "megye": "Baranya megye"
+ },
+ "Martonvásár": {
+  "jaras": null,
+  "lat": 47.3299,
+  "lon": 18.76873,
+  "megye": "Fejér megye"
+ },
+ "Martonyi": {
+  "jaras": null,
+  "lat": 48.47206,
+  "lon": 20.76483,
+  "megye": "Borsod-Abaúj-Zemplén megye"
+ },
+ "Maráza": {
+  "jaras": null,
+  "lat": 46.07506,
+  "lon": 18.51359,
+  "megye": "Baranya megye"
+ },
+ "Maróc": {
+  "jaras": null,
+  "lat": 46.54839,
+  "lon": 16.66517,
+  "megye": "Zala megye"
+ },
+ "Matty": {
+  "jaras": null,
+  "lat": 45.7934,
+  "lon": 18.26331,
+  "megye": "Baranya megye"
+ },
  "Mecseknádasd": {
   "jaras": null,
   "lat": 46.22441,
   "lon": 18.46452,
   "megye": "Baranya vármegye"
+ },
+ "Mecsér": {
+  "jaras": null,
+  "lat": 47.79578,
+  "lon": 17.47674,
+  "megye": "Győr-Moson-Sopron megye"
+ },
+ "Medgyesbodzás": {
+  "jaras": null,
+  "lat": 46.51816,
+  "lon": 20.96016,
+  "megye": "Békés megye"
+ },
+ "Medgyesegyháza": {
+  "jaras": null,
+  "lat": 46.49814,
+  "lon": 21.02809,
+  "megye": "Békés megye"
+ },
+ "Medina": {
+  "jaras": null,
+  "lat": 46.47386,
+  "lon": 18.64336,
+  "megye": "Tolna megye"
+ },
+ "Megyaszó": {
+  "jaras": null,
+  "lat": 48.18738,
+  "lon": 21.05419,
+  "megye": "Borsod-Abaúj-Zemplén megye"
+ },
+ "Megyer": {
+  "jaras": null,
+  "lat": 47.06112,
+  "lon": 17.19233,
+  "megye": "Veszprém megye"
+ },
+ "Mekényes": {
+  "jaras": null,
+  "lat": 46.38942,
+  "lon": 18.33363,
+  "megye": "Baranya megye"
+ },
+ "Mende": {
+  "jaras": null,
+  "lat": 47.42887,
+  "lon": 19.45154,
+  "megye": "Pest megye"
+ },
+ "Merenye": {
+  "jaras": null,
+  "lat": 46.06974,
+  "lon": 17.69848,
+  "megye": "Baranya megye"
  },
  "Orosháza": {
   "jaras": null,
