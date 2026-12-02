@@ -286,6 +286,13 @@ function render() {
   const comp = list.filter(i => i.comparable).length;
   $("stats").textContent = `${list.length} hirdetmény (${comp} árral összehasonlítható)` +
     (state.tel ? ` — ${state.tel}` : "");
+  const newest = ITEMS.reduce((m, i) => (i.kifuggesztes || "") > m ? i.kifuggesztes : m, "");
+  if (newest) {
+    const days = Math.round((new Date(today) - new Date(newest)) / 864e5);
+    $("stats").textContent += ` · legfrissebb adat: ${newest}` +
+      (days > 5 ? ` — FIGYELEM: ${days} napja nem érkezett új hirdetmény, a gyűjtő áll!` : "") +
+      (!list.length && state.live ? " A „csak élő” szűrő miatt üres a lista — kapcsold ki a korábbiakhoz." : "");
+  }
   $("listBtn").textContent = `Lista (${list.length})`;
   const q = new URLSearchParams();
   for (const [k, v] of Object.entries(state)) if (v !== "" && v !== false && !(k === "m" && v === "adasvetel") && !(k === "live" && v === true) && !(k === "sort" && v === "uj")) q.set(k, v);
